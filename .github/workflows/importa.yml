@@ -1,0 +1,73 @@
+name: Importa l'archivio storico
+
+# Scarica dai siti dell'Istituto Marani e da Dropbox tutto il materiale (foto, PDF, testi)
+# e lo pubblica qui. Si lancia a mano da Actions → "Importa l'archivio storico" → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      parti:
+        description: "Cosa importare (istituto, piazza, foto)"
+        default: "istituto piazza foto"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: archivio
+  cancel-in-progress: false
+
+jobs:
+  importa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Strumenti
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pip install -q pillow requests beautifulsoup4
+      - name: Scarica e prepara il materiale
+        run: python tools/importa.py ${{ inputs.parti }}
+      - name: Originali nelle release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          up() {
+            tag="$1"; title="$2"; notes="$3"; shift 3
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$title" --notes "$notes"
+            gh release upload "$tag" "$@" --clobber
+          }
+          if ls _lavoro/release-foto/*.zip >/dev/null 2>&1; then
+            up foto-originali "Archivio fotografico: le foto originali" "Le foto originali dell'Archivio Foto Storiche di Fabbrico (Istituto Pietro Marani), un file zip per categoria." _lavoro/release-foto/*.zip
+          fi
+          if ls _lavoro/release-piazza/*.pdf >/dev/null 2>&1; then
+            up la-piazza-arretrati "La Piazza: i numeri arretrati" "I numeri de La Piazza pubblicati dall'Istituto Marani dal 2015." _lavoro/release-piazza/*.pdf
+          fi
+          up copia-siti "Copia delle pagine dei vecchi siti" "Le pagine HTML di archiviofotofabbrico-ismos.it e istitutomarani-almanacco.it al momento della chiusura." _lavoro/release-siti/*.zip
+      - name: Salva nel repository
+        run: |
+          rm -rf _lavoro
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -q -m "Archivio storico importato dai vecchi siti"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  pubblica:
+    needs: importa
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

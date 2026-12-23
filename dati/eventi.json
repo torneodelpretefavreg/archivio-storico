@@ -5,7 +5,7 @@
    "k": "torneo-del-prete",
    "nome": "Torneo del Prete",
    "padre": "",
-   "n": 25,
+   "n": 45,
    "desc": "Torneo di calcio estivo a Fabbrico"
   },
   {
@@ -27,7 +27,7 @@
    "nome": "Festival Fabbrico",
    "padre": "",
    "desc": "Il festival di fine estate in paese",
-   "n": 12
+   "n": 36
   },
   {
    "k": "festival-fabbrico/2026",
@@ -40,7 +40,7 @@
     "festival2026-03",
     "festival2026-05"
    ],
-   "n": 12,
+   "n": 36,
    "data": "2026-09"
   },
   {
@@ -63,6 +63,20 @@
     "ideaverde2026-11"
    ],
    "n": 13
+  },
+  {
+   "k": "torneo-del-prete/2025",
+   "nome": "2025 · II edizione",
+   "padre": "torneo-del-prete",
+   "data": "2025-07",
+   "desc": "le ultime due serate, 16 e 18 luglio",
+   "cover": [
+    "tdp2025-18",
+    "tdp2025-05",
+    "tdp2025-08",
+    "tdp2025-19"
+   ],
+   "n": 20
   }
  ],
  "foto": [
@@ -413,6 +427,314 @@
    "id": "ideaverde2026-13",
    "t": "La sera, musica in piazza",
    "c": "idea-verde/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "festival2026-13",
+   "t": "Il DJ set in piazza",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-14",
+   "t": "Un brindisi in piazza",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-15",
+   "t": "In bianco e nero, alla consolle",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-16",
+   "t": "Alla consolle",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-17",
+   "t": "Hamburger sulla piastra",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-18",
+   "t": "Le volontarie al bar",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-19",
+   "t": "Chiacchiere in piazza",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-20",
+   "t": "Sorrisi alla festa",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-21",
+   "t": "Alla consolle, da vicino",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-22",
+   "t": "Tra amiche",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-23",
+   "t": "Un brindisi al tavolo",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-24",
+   "t": "Il DJ della serata",
+   "c": "festival-fabbrico/2026",
+   "w": 1201,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-25",
+   "t": "La consolle in piazza",
+   "c": "festival-fabbrico/2026",
+   "w": 1201,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-26",
+   "t": "Un piatto dello stand",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-27",
+   "t": "In piazza la sera",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-28",
+   "t": "Allo stand gastronomico",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-29",
+   "t": "A cena in piazza",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-30",
+   "t": "Ai fornelli",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-31",
+   "t": "Si prepara da mangiare",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-32",
+   "t": "Gente allo stand",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-33",
+   "t": "Il pubblico della serata",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-34",
+   "t": "L’ultimo DJ set",
+   "c": "festival-fabbrico/2026",
+   "w": 1201,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-35",
+   "t": "I volontari al lavoro",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-36",
+   "t": "I volontari dello stand",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2025-01",
+   "t": "16 luglio: contrasto a centrocampo",
+   "c": "torneo-del-prete/2025",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2025-02",
+   "t": "16 luglio: azione in attacco",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-03",
+   "t": "16 luglio: il campo all’imbrunire",
+   "c": "torneo-del-prete/2025",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2025-04",
+   "t": "16 luglio: azione sotto porta",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-05",
+   "t": "16 luglio: la parata",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-06",
+   "t": "16 luglio: duello per il pallone",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-07",
+   "t": "16 luglio: il tuffo del portiere",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-08",
+   "t": "Serata finale: lo staff in maglia rossa",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-09",
+   "t": "Serata finale: lo staff al completo",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-10",
+   "t": "Serata finale: le squadre schierate",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-11",
+   "t": "Serata finale: azione a centrocampo",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-12",
+   "t": "Serata finale: il campo al tramonto",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-13",
+   "t": "Serata finale: le luci della festa",
+   "c": "torneo-del-prete/2025",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2025-14",
+   "t": "Serata finale: le squadre tra i fumogeni",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-15",
+   "t": "Finale: azione in area",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-16",
+   "t": "Finale: in notturna",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-17",
+   "t": "Premiazioni: le squadre",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-18",
+   "t": "Premiazioni: la coppa alzata",
+   "c": "torneo-del-prete/2025",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2025-19",
+   "t": "Festa finale con i fumogeni",
+   "c": "torneo-del-prete/2025",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2025-20",
+   "t": "La squadra vincitrice",
+   "c": "torneo-del-prete/2025",
    "w": 1600,
    "h": 1067
   }

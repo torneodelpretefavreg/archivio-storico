@@ -1,8 +1,10 @@
 name: Importa le foto degli eventi
 
-# Scarica da Google Drive le foto elencate in eventi/da-importare.json,
-# le prepara per il sito e pubblica l'archivio.
+# Scarica da Google Drive le foto elencate in eventi/da-importare.json e quelle caricate
+# dall'area riservata del sito, le prepara per il sito e pubblica l'archivio.
 on:
+  schedule:
+    - cron: "41 * * * *"
   push:
     branches: [main]
     paths: ["eventi/da-importare.json"]
@@ -25,6 +27,8 @@ jobs:
   importa:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    outputs:
+      nuove: ${{ steps.salva.outputs.nuove }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,21 +40,26 @@ jobs:
           ALBUM=$(jq -r '.inputs.album // ""' "$GITHUB_EVENT_PATH")
           if [ -n "$ALBUM" ]; then echo "::add-mask::$ALBUM"; echo "ALBUM=$ALBUM" >> "$GITHUB_ENV"; fi
       - name: Scarica e prepara le foto
-        run: python tools/importa_eventi.py
+        run: |
+          python tools/importa_eventi.py
+          python tools/foto_da_admin.py
       - name: Salva nel repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -q -m "Foto degli eventi importate da Google Drive"
-          git push
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+          if git diff --cached --quiet; then echo "nuove=no" >> "$GITHUB_OUTPUT"; else git commit -q -m "Foto degli eventi importate"; git push; echo "nuove=si" >> "$GITHUB_OUTPUT"; fi
+        id: salva
+      - if: steps.salva.outputs.nuove == 'si'
+        uses: actions/configure-pages@v5
+      - if: steps.salva.outputs.nuove == 'si'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: .
 
   pubblica:
     needs: importa
+    if: needs.importa.outputs.nuove == 'si'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -1,0 +1,181 @@
+{
+ "aggiornato": "2026-12-23",
+ "categorie": [
+  {
+   "k": "torneo-del-prete",
+   "nome": "Torneo del Prete",
+   "padre": "",
+   "n": 22,
+   "desc": "Torneo di calcio estivo a Fabbrico"
+  },
+  {
+   "k": "torneo-del-prete/2026",
+   "nome": "2026 · III edizione",
+   "padre": "torneo-del-prete",
+   "n": 22,
+   "desc": "dal 22 giugno al 17 luglio",
+   "cover": [
+    "tdp2026-07",
+    "tdp2026-09",
+    "tdp2026-12",
+    "tdp2026-22"
+   ]
+  }
+ ],
+ "foto": [
+  {
+   "id": "tdp2026-01",
+   "t": "22 giugno: foto di squadra prima della partita",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-02",
+   "t": "22 giugno: azione in area, con il pubblico alla rete",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-03",
+   "t": "22 giugno: azione sotto porta all’imbrunire",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-04",
+   "t": "22 giugno: lo staff a fine serata",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-05",
+   "t": "24 giugno: mischia davanti alla porta",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-06",
+   "t": "24 giugno: le squadre schierate prima del fischio d’inizio",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-07",
+   "t": "24 giugno: gol sotto il cielo del tramonto",
+   "c": "torneo-del-prete/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2026-08",
+   "t": "24 giugno: contrasto di testa",
+   "c": "torneo-del-prete/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2026-09",
+   "t": "26 giugno: saluti con l’arbitro dopo la partita",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-10",
+   "t": "26 giugno: al bancone del bar",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-11",
+   "t": "26 giugno: lo staff al lavoro",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-12",
+   "t": "26 giugno: lo staff in maglia rossa",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-13",
+   "t": "28 giugno: dribbling in notturna",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-14",
+   "t": "28 giugno: tavolate in piazza prima delle partite",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-15",
+   "t": "6 luglio: azione a centrocampo",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1069
+  },
+  {
+   "id": "tdp2026-16",
+   "t": "8 luglio: foto di squadra in notturna",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1069
+  },
+  {
+   "id": "tdp2026-17",
+   "t": "8 luglio: partita sotto le luci",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1069
+  },
+  {
+   "id": "tdp2026-18",
+   "t": "Ultima serata: semifinale",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-19",
+   "t": "Ultima serata: finale",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-20",
+   "t": "Ultima serata: finale del torneo Junior",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-21",
+   "t": "Premiazioni: il premio per il miglior gol",
+   "c": "torneo-del-prete/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "tdp2026-22",
+   "t": "Premiazioni: festa con le torte",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  }
+ ]
+}

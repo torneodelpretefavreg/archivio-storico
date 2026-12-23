@@ -25,8 +25,11 @@ ALBUM_RE = re.compile(r'\["(https://lh3\.googleusercontent\.com/pw/[A-Za-z0-9_\-
 
 def foto_album(link):
     """Le foto di un album condiviso di Google Foto (indirizzo letto dal workflow, non salvato qui)."""
-    html = requests.get(link, timeout=120, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "it"}).text
-    return list(dict.fromkeys(m.group(1) for m in ALBUM_RE.finditer(html) if int(m.group(2)) > 1000))
+    r = requests.get(link, timeout=120, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept-Language": "it-IT,it;q=0.9"})
+    html = r.text
+    urls = list(dict.fromkeys(m.group(1) for m in ALBUM_RE.finditer(html) if int(m.group(2)) > 1000))
+    print("album:", r.status_code, len(html), "caratteri,", len(urls), "foto;", [u.split("/pw/")[1][:16] for u in urls[:3]], "host:", r.url.split("/")[2])
+    return urls
 
 
 def scarica_url(url):

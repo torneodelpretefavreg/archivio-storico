@@ -5,14 +5,14 @@
    "k": "torneo-del-prete",
    "nome": "Torneo del Prete",
    "padre": "",
-   "n": 22,
+   "n": 25,
    "desc": "Torneo di calcio estivo a Fabbrico"
   },
   {
    "k": "torneo-del-prete/2026",
    "nome": "2026 · III edizione",
    "padre": "torneo-del-prete",
-   "n": 22,
+   "n": 25,
    "desc": "dal 22 giugno al 17 luglio",
    "cover": [
     "tdp2026-07",
@@ -20,6 +20,26 @@
     "tdp2026-12",
     "tdp2026-22"
    ]
+  },
+  {
+   "k": "festival-fabbrico",
+   "nome": "Festival Fabbrico",
+   "padre": "",
+   "desc": "Il festival di fine estate in paese",
+   "n": 12
+  },
+  {
+   "k": "festival-fabbrico/2026",
+   "nome": "2026",
+   "padre": "festival-fabbrico",
+   "desc": "settembre, in piazza",
+   "cover": [
+    "festival2026-01",
+    "festival2026-07",
+    "festival2026-03",
+    "festival2026-05"
+   ],
+   "n": 12
   }
  ],
  "foto": [
@@ -164,6 +184,27 @@
    "h": 1067
   },
   {
+   "id": "tdp2026-23",
+   "t": "Ultima serata: il pubblico prima delle premiazioni",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-24",
+   "t": "Premiazioni: le coppe pronte sul tavolo",
+   "c": "torneo-del-prete/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "tdp2026-25",
+   "t": "Premiazioni: la consegna della coppa",
+   "c": "torneo-del-prete/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
    "id": "tdp2026-21",
    "t": "Premiazioni: il premio per il miglior gol",
    "c": "torneo-del-prete/2026",
@@ -176,6 +217,90 @@
    "c": "torneo-del-prete/2026",
    "w": 1600,
    "h": 1067
+  },
+  {
+   "id": "festival2026-01",
+   "t": "La musica in piazza al tramonto",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-02",
+   "t": "Il DJ set all’imbrunire",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-03",
+   "t": "Ai fornelli dello stand gastronomico",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-04",
+   "t": "Sulla piastra",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-05",
+   "t": "I volontari al bar",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-06",
+   "t": "Un brindisi tra amici",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-07",
+   "t": "La piazza piena",
+   "c": "festival-fabbrico/2026",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "id": "festival2026-08",
+   "t": "Musica fino a tardi",
+   "c": "festival-fabbrico/2026",
+   "w": 1201,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-09",
+   "t": "I volontari dello stand",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-10",
+   "t": "Alla griglia",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-11",
+   "t": "Il pubblico della sera",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
+  },
+  {
+   "id": "festival2026-12",
+   "t": "La piazza di notte",
+   "c": "festival-fabbrico/2026",
+   "w": 1067,
+   "h": 1600
   }
  ]
 }

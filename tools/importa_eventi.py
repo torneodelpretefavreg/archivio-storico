@@ -3,11 +3,11 @@
 Legge eventi/da-importare.json, scarica ogni foto, la riduce per il web (1600 px e miniatura
 da 400 px, senza dati EXIF), aggiorna dati/eventi.json e infine cancella la lista.
 """
-import io, json, os, sys
+import io, json, os, re, sys
 import requests
 from PIL import Image, ImageOps
 
-LISTA = "eventi/da-importare.json"
+LISTE = ["eventi/da-importare.json", "eventi/da-importare-album.json"]
 DATI = "dati/eventi.json"
 
 
@@ -20,10 +20,29 @@ def scarica(drive_id):
     return r.content
 
 
+ALBUM_RE = re.compile(r'\["(https://lh3\.googleusercontent\.com/pw/[A-Za-z0-9_\-]+)",(\d+),(\d+)')
+
+
+def foto_album(link):
+    """Le foto di un album condiviso di Google Foto (indirizzo letto dal workflow, non salvato qui)."""
+    html = requests.get(link, timeout=120, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "it"}).text
+    return list(dict.fromkeys(m.group(1) for m in ALBUM_RE.finditer(html) if int(m.group(2)) > 1000))
+
+
+def scarica_url(url):
+    r = requests.get(url, timeout=300); r.raise_for_status(); return r.content
+
+
 def main():
-    if not os.path.exists(LISTA):
-        print("niente da importare"); return
+    for lista in LISTE:
+        if os.path.exists(lista):
+            importa(lista)
+
+
+def importa(LISTA):
     todo = json.load(open(LISTA, encoding="utf-8"))
+    album = os.environ.get("ALBUM", "").strip()
+    urls = foto_album(album) if album and any("match" in f for f in todo.get("foto", [])) else []
     data = json.load(open(DATI, encoding="utf-8")) if os.path.exists(DATI) else {"categorie": [], "foto": []}
     cats = {c["k"]: c for c in data["categorie"]}
     for c in todo.get("categorie", []):
@@ -31,7 +50,14 @@ def main():
     foto = [f for f in data["foto"]]
     os.makedirs("eventi/foto", exist_ok=True); os.makedirs("eventi/mini", exist_ok=True)
     for item in todo.get("foto", []):
-        im = ImageOps.exif_transpose(Image.open(io.BytesIO(scarica(item["drive"])))).convert("RGB")
+        if "drive" in item:
+            raw = scarica(item["drive"])
+        else:
+            hit = [u for u in urls if u.split("/pw/")[1].startswith(item["match"])]
+            if not hit:
+                raise SystemExit(f"Foto {item['id']} non trovata nell'album: lancia il workflow indicando il link dell'album.")
+            raw = scarica_url(hit[0] + "=d")
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB")
         w, h = im.size
         s = 1600 / max(w, h); big = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
         m = 400 / max(w, h); mini = im.resize((round(w * m), round(h * m)), Image.LANCZOS)

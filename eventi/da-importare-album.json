@@ -1,0 +1,103 @@
+{
+ "categorie": [
+  {
+   "k": "idea-verde",
+   "nome": "Idea Verde",
+   "padre": "",
+   "desc": "La fiera florovivaistica nelle vie del centro"
+  },
+  {
+   "k": "idea-verde/2026",
+   "nome": "2026",
+   "padre": "idea-verde",
+   "data": "2026-04",
+   "desc": "10 e 11 aprile, nelle vie del centro",
+   "cover": [
+    "ideaverde2026-01",
+    "ideaverde2026-06",
+    "ideaverde2026-08",
+    "ideaverde2026-11"
+   ]
+  }
+ ],
+ "foto": [
+  {
+   "match": "AP1GczM3LC9o5TJxjTMKM9HPE442mZZn",
+   "id": "ideaverde2026-01",
+   "t": "Il centro dall’alto, con gli stand della fiera",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczN-0dKhvtjJPSaRBZbIKSUxI5Ry",
+   "id": "ideaverde2026-02",
+   "t": "La fiera vista dal drone",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczMHNcbj-Wfmp-WqnIkQ-Z8QlX9d",
+   "id": "ideaverde2026-03",
+   "t": "La piazza davanti alla chiesa, pronta per la festa",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczMhIp_iz2hzk52WWVdJ9hYIHw0d",
+   "id": "ideaverde2026-04",
+   "t": "Lo stand del Torneo del Prete davanti alla chiesa",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczPh2ufjRZv-PuNAr0KyDI06BCfu",
+   "id": "ideaverde2026-05",
+   "t": "Le vie del centro con le bancarelle",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczOOBNblB1su0PNAeQ36IfBf7GMo",
+   "id": "ideaverde2026-06",
+   "t": "Lo stand della Pro Loco Fabbrico, con la musica",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczOtDiOTEKgl-PeqxUbxmR8EO4F9",
+   "id": "ideaverde2026-07",
+   "t": "Allo stand della Pro Loco",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczM8kNjnCe3sPyLLu2UHh2YIp6ME",
+   "id": "ideaverde2026-08",
+   "t": "I volontari ai fornelli",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczMyksEip4c6njRg3Xf5TGQvumy4",
+   "id": "ideaverde2026-09",
+   "t": "Ai fornelli",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczM2SyLHzIMQDCYbFw2LYzZ5JF6f",
+   "id": "ideaverde2026-10",
+   "t": "Polenta pronta da friggere",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczNKIB8m5r6HACBXLwc__N7C4H1y",
+   "id": "ideaverde2026-11",
+   "t": "Tavolate in piazza",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczMDI_vAoKlsopJrlycrUsb5iUBo",
+   "id": "ideaverde2026-12",
+   "t": "In piazza tra amici",
+   "c": "idea-verde/2026"
+  },
+  {
+   "match": "AP1GczOylwary8RXJx7aXYcOqKGXYVRy",
+   "id": "ideaverde2026-13",
+   "t": "La sera, musica in piazza",
+   "c": "idea-verde/2026"
+  }
+ ]
+}

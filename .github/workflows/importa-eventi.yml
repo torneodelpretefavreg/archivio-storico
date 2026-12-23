@@ -7,6 +7,10 @@ on:
     branches: [main]
     paths: ["eventi/da-importare.json"]
   workflow_dispatch:
+    inputs:
+      album:
+        description: "Link dell'album condiviso di Google Foto (non viene salvato né mostrato nei log)"
+        required: false
 
 permissions:
   contents: write
@@ -27,6 +31,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q pillow requests
+      - name: Link dell'album, nascosto nei log
+        run: |
+          ALBUM=$(jq -r '.inputs.album // ""' "$GITHUB_EVENT_PATH")
+          if [ -n "$ALBUM" ]; then echo "::add-mask::$ALBUM"; echo "ALBUM=$ALBUM" >> "$GITHUB_ENV"; fi
       - name: Scarica e prepara le foto
         run: python tools/importa_eventi.py
       - name: Salva nel repository

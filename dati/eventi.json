@@ -42,6 +42,27 @@
    ],
    "n": 12,
    "data": "2026-09"
+  },
+  {
+   "k": "idea-verde",
+   "nome": "Idea Verde",
+   "padre": "",
+   "desc": "La fiera florovivaistica nelle vie del centro",
+   "n": 13
+  },
+  {
+   "k": "idea-verde/2026",
+   "nome": "2026",
+   "padre": "idea-verde",
+   "data": "2026-04",
+   "desc": "10 e 11 aprile, nelle vie del centro",
+   "cover": [
+    "ideaverde2026-01",
+    "ideaverde2026-06",
+    "ideaverde2026-08",
+    "ideaverde2026-11"
+   ],
+   "n": 13
   }
  ],
  "foto": [
@@ -303,6 +324,97 @@
    "c": "festival-fabbrico/2026",
    "w": 1067,
    "h": 1600
+  },
+  {
+   "id": "ideaverde2026-01",
+   "t": "Il centro dall’alto, con gli stand della fiera",
+   "c": "idea-verde/2026",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "id": "ideaverde2026-02",
+   "t": "La fiera vista dal drone",
+   "c": "idea-verde/2026",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "id": "ideaverde2026-03",
+   "t": "La piazza davanti alla chiesa, pronta per la festa",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-04",
+   "t": "Lo stand del Torneo del Prete davanti alla chiesa",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-05",
+   "t": "Le vie del centro con le bancarelle",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-06",
+   "t": "Lo stand della Pro Loco Fabbrico, con la musica",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-07",
+   "t": "Allo stand della Pro Loco",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-08",
+   "t": "I volontari ai fornelli",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-09",
+   "t": "Ai fornelli",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-10",
+   "t": "Polenta pronta da friggere",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-11",
+   "t": "Tavolate in piazza",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-12",
+   "t": "In piazza tra amici",
+   "c": "idea-verde/2026",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "id": "ideaverde2026-13",
+   "t": "La sera, musica in piazza",
+   "c": "idea-verde/2026",
+   "w": 1600,
+   "h": 1067
   }
  ]
 }

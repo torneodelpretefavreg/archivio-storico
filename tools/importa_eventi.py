@@ -20,15 +20,16 @@ def scarica(drive_id):
     return r.content
 
 
-ALBUM_RE = re.compile(r'\["(https://lh3\.googleusercontent\.com/pw/[A-Za-z0-9_\-]+)",(\d+),(\d+)')
+# ogni foto dell'album: ["AF1Qip…" (codice fisso della foto), ["https://lh3…" (indirizzo che cambia a ogni visita), larghezza, altezza
+ALBUM_RE = re.compile(r'\["(AF1Qip[A-Za-z0-9_\-]+)",\["(https://lh3\.googleusercontent\.com/pw/[A-Za-z0-9_\-]+)",(\d+),(\d+)')
 
 
 def foto_album(link):
     """Le foto di un album condiviso di Google Foto (indirizzo letto dal workflow, non salvato qui)."""
     r = requests.get(link, timeout=120, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept-Language": "it-IT,it;q=0.9"})
     html = r.text
-    urls = list(dict.fromkeys(m.group(1) for m in ALBUM_RE.finditer(html) if int(m.group(2)) > 1000))
-    print("album:", r.status_code, len(html), "caratteri,", len(urls), "foto;", [u.split("/pw/")[1][:16] for u in urls[:3]], "host:", r.url.split("/")[2])
+    urls = {m.group(1): m.group(2) for m in ALBUM_RE.finditer(html)}
+    print("album:", r.status_code, len(urls), "elementi")
     return urls
 
 
@@ -45,7 +46,7 @@ def main():
 def importa(LISTA):
     todo = json.load(open(LISTA, encoding="utf-8"))
     album = os.environ.get("ALBUM", "").strip()
-    urls = foto_album(album) if album and any("match" in f for f in todo.get("foto", [])) else []
+    urls = foto_album(album) if album and any("key" in f for f in todo.get("foto", [])) else {}
     data = json.load(open(DATI, encoding="utf-8")) if os.path.exists(DATI) else {"categorie": [], "foto": []}
     cats = {c["k"]: c for c in data["categorie"]}
     for c in todo.get("categorie", []):
@@ -56,10 +57,9 @@ def importa(LISTA):
         if "drive" in item:
             raw = scarica(item["drive"])
         else:
-            hit = [u for u in urls if u.split("/pw/")[1].startswith(item["match"])]
-            if not hit:
+            if item["key"] not in urls:
                 raise SystemExit(f"Foto {item['id']} non trovata nell'album: lancia il workflow indicando il link dell'album.")
-            raw = scarica_url(hit[0] + "=d")
+            raw = scarica_url(urls[item["key"]] + "=d")
         im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB")
         w, h = im.size
         s = 1600 / max(w, h); big = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
